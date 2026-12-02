@@ -1,0 +1,13 @@
+# Microsoft authentication
+.msal_cache.json
+*.token
+.env
+.env.*
+
+# Python environment
+.venv/
+venv/
+
+# Python-generated files
+__pycache__/
+*.pyc
